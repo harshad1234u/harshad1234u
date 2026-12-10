@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=20261209113230" />
-    <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=20261209113230" />
-    <img alt="harshad1234u's GitHub profile" src="dark_mode.svg?v=20261209113230" />
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=20261210031129" />
+    <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=20261210031129" />
+    <img alt="harshad1234u's GitHub profile" src="dark_mode.svg?v=20261210031129" />
   </picture>
 </p>
 
